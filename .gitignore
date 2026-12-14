@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Runtime SQLite database, logs & PID files (auto-initialized on startup)
+data/
+
+# macOS
+.DS_Store
